@@ -1,6 +1,8 @@
 # GINGERS HAVE SOULS
 
-[![Watch the video](https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg)](<https://youtu.be/9I30ScaB4Ak>)
+<video width="600" controls>
+   <source src="https://youtu.be/USxQIHifzs0" type="video/mp4">
+</video>
 
 https://youtu.be/USxQIHifzs0
 
